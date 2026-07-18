@@ -1,0 +1,56 @@
+{
+  "upper_body": [
+    {
+      "item_types": ["Kurta shirt", "Jackets", "Waistcoat"],
+      "size": "S",
+      "chest_inches": "36-38"
+    },
+    {
+      "item_types": ["Kurta shirt", "Jackets", "Waistcoat"],
+      "size": "M",
+      "chest_inches": "38-40"
+    },
+    {
+      "item_types": ["Kurta shirt", "Jackets", "Waistcoat"],
+      "size": "L",
+      "chest_inches": "40-42"
+    },
+    {
+      "item_types": ["Kurta shirt", "Jackets", "Waistcoat"],
+      "size": "XL",
+      "chest_inches": "42-44"
+    },
+    {
+      "item_types": ["Kurta shirt", "Jackets", "Waistcoat"],
+      "size": "XXL",
+      "chest_inches": "44-46"
+    }
+  ],
+  "lower_body": [
+    {
+      "item_types": ["Trousers"],
+      "size": "S",
+      "waist_inches": "28-32"
+    },
+    {
+      "item_types": ["Trousers"],
+      "size": "M",
+      "waist_inches": "32-36"
+    },
+    {
+      "item_types": ["Trousers"],
+      "size": "L",
+      "waist_inches": "36-40"
+    },
+    {
+      "item_types": ["Trousers"],
+      "size": "XL",
+      "waist_inches": "40-44"
+    },
+    {
+      "item_types": ["Trousers"],
+      "size": "XXL",
+      "waist_inches": "44-48"
+    }
+  ]
+}
