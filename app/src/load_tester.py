@@ -30,9 +30,9 @@
 import asyncio
 import httpx
 
-TARGET_URL = "http://localhost:8000/upper_body_size"
-TOTAL_REQUESTS = 100
-CONCURRENT_REQUESTS = 11  # Enforced via the Semaphore below
+TARGET_URL = "http://10.10.29.164:8080/upper_body_size"
+TOTAL_REQUESTS = 10
+CONCURRENT_REQUESTS = 5  # Enforced via the Semaphore below
 
 TEST_PAYLOAD = {
     "height": 175.0,

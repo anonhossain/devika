@@ -26,10 +26,9 @@ if __name__ == "__main__":
     import uvicorn
     uvicorn.run(
         "main:app",
-        host="localhost",
-        lifecycle="auto",
-        limit_concurrency=10,
-        limit_max_requests=10,
+        host="10.10.29.164",
+        # limit_concurrency=100,
+        # limit_max_requests=50,
         port=8080,
         reload=True
     )
